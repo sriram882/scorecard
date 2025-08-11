@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Cricket Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard">
+        <h1>🏏 Live Cricket Dashboard</h1>
+
+        <div class="match-info">
+            <p><strong>Match:</strong> India vs Australia</p>
+            <p><strong>Venue:</strong> Eden Gardens</p>
+            <p id="innings">Innings: 1 (India Batting)</p>
+        </div>
+
+        <div class="score-section">
+            <h2 id="batting-team">India</h2>
+            <p id="team-score">0 / 0</p>
+            <p id="team-overs">Overs: 0.0</p>
+        </div>
+
+        <h3>Batsmen</h3>
+        <table id="batsmen-table">
+            <tr>
+                <th>Name</th>
+                <th>Runs</th>
+                <th>Balls</th>
+                <th>Strike Rate</th>
+            </tr>
+        </table>
+
+        <h3>Bowler</h3>
+        <table id="bowler-table">
+            <tr>
+                <th>Name</th>
+                <th>Overs</th>
+                <th>Runs</th>
+                <th>Wickets</th>
+            </tr>
+        </table>
+
+        <div class="controls">
+            <input type="text" id="batsmanName" placeholder="Batsman Name">
+            <input type="number" id="runsScored" placeholder="Runs" min="0" max="6">
+            <input type="number" id="wicketsTaken" placeholder="Wicket" min="0" max="1">
+            <input type="text" id="bowlerName" placeholder="Bowler Name">
+            <button onclick="addBall()">Add Ball</button>
+            <button onclick="switchInnings()">Switch Innings</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
